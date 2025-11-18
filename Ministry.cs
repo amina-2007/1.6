@@ -44,6 +44,9 @@ namespace _1._6
 
                 return loserSchools;
             }
-        
+        public void AddSchool(School school)
+        {
+            Schools.Add(school);
+        }
     }
 }

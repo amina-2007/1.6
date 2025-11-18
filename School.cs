@@ -26,7 +26,10 @@ namespace _1._6
             return res;
                  
             }
-         
-        
+        public void AddStudent(Student student)
+        {
+            Students.Add(student);
+        }
+
     }
 }
