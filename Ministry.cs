@@ -24,7 +24,7 @@ namespace _1._6
                 {
                     var honor = school.Analyze(student => student.AverageGrade == 5.0);
                 if (honor.Count> 0)
-                    honors.AddRange(honor);
+                    honors.AddRange(honor); 
                 }
 
                 return honors;
